@@ -1,4 +1,5 @@
 import {
+  concepts,
   education,
   otherProjects,
   profile,
@@ -137,6 +138,30 @@ export default function Portfolio() {
                   <span className="others__name">{p.name}</span>
                   <span className="others__detail">{p.detail}</span>
                   <span className="others__stack">{p.stack}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="others">
+            <h3 className="others__title">Propostas de conceito</h3>
+            <p className="others__lead">
+              Sites que criei por iniciativa própria para apresentar a empresas. Não são clientes.
+            </p>
+            <ul className="others__list">
+              {concepts.map((c) => (
+                <li key={c.name}>
+                  <span className="others__name">
+                    {c.site ? (
+                      <a href={c.site} target="_blank" rel="noreferrer">
+                        {c.name}
+                      </a>
+                    ) : (
+                      c.name
+                    )}
+                  </span>
+                  <span className="others__detail">{c.detail}</span>
+                  <span className="others__stack">{c.stack}</span>
                 </li>
               ))}
             </ul>

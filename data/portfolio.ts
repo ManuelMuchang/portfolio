@@ -28,10 +28,10 @@ export const profile = {
   title: "Desenvolvedor de software e técnico de informática",
   location: "Maputo, Moçambique",
   intro:
-    "Construo aplicações web e mobile para empresas em Moçambique e dou suporte informático: computadores, sistemas e redes.",
+    "Desenvolvedor de software e técnico de suporte na Highlighter. Construo aplicações web e mobile para empresas em Moçambique e dou suporte informático: computadores, equipamentos e manutenção.",
   highlights: [
     "Aplicações mobile com Flutter e Dart, e backend com Laravel",
-    "Sites institucionais em Next.js, React e TypeScript",
+    "Sites para clientes em Next.js, React e TypeScript, através da Manuel Junior Digital",
     "Suporte técnico, instalação de sistemas e redes",
     "Licenciatura em Informática de Sistemas no ISCIM",
   ],
@@ -80,6 +80,7 @@ export const projects: Project[] = [
       "Produtos e dados da empresa em ficheiros JSON, fáceis de actualizar sem mexer no código",
     ],
     stack: ["React 19", "Vite", "Tailwind CSS 4", "React Router"],
+    site: "https://bssmoz.com",
     code: "https://github.com/ManuelMuchang/bssmoz.com",
     panel: {
       background: "#E8EEF8",
@@ -110,6 +111,27 @@ export const projects: Project[] = [
       image: "/projects/libombo.png",
       imageAlt: "Página inicial do site da Libombo Imobiliária",
       imageKind: "screenshot",
+    },
+  },
+  {
+    slug: "sge",
+    name: "SGE",
+    kind: "Sistema de gestão para escolas privadas",
+    role: "Projeto em equipa, em desenvolvimento (frontend)",
+    summary:
+      "Plataforma multi-escola para escolas privadas em Moçambique: cada escola tem a sua página pública e uma área de gestão académica e financeira. Em desenvolvimento, em 8 sprints Scrum.",
+    work: [
+      "Frontend em React, TypeScript e Vite, organizado por funcionalidades",
+      "Páginas públicas das escolas com Thymeleaf",
+      "Funcionalidades de gestão escolar: alunos, matrículas, notas, pautas e presenças",
+      "Trabalho em equipa com Scrum, Trello e Git",
+    ],
+    stack: ["React", "TypeScript", "Vite", "Thymeleaf", "Java", "Spring Boot", "PostgreSQL"],
+    note: "Em desenvolvimento. Código privado.",
+    panel: {
+      background: "#EFE9DD",
+      ink: "#7A3E12",
+      title: "SGE",
     },
   },
   {
@@ -148,17 +170,38 @@ export const otherProjects = [
   },
 ];
 
+// Propostas de conceito: sites criados por iniciativa própria para mostrar a empresas.
+// Não são clientes. Quando houver link publicado, preenche o campo `site`.
+export const concepts: { name: string; detail: string; stack: string; site?: string }[] = [
+  {
+    name: "Websites de proposta",
+    detail: "Sete websites para escolas, clínica, ginásio e restaurantes, criados para apresentar a cada empresa",
+    stack: "React, Vite, Tailwind CSS, Vercel",
+  },
+  {
+    name: "Convites digitais",
+    detail: "Convites para WhatsApp com localização no mapa, e convites impressos",
+    stack: "Web, Vercel",
+    site: "https://convite-ana-carlos.vercel.app",
+  },
+  {
+    name: "Catálogos e menus digitais",
+    detail: "Propostas de catálogo e menu digital com pedidos por WhatsApp",
+    stack: "React, Tailwind CSS",
+  },
+];
+
 export const skills: { area: string; items: string[] }[] = [
   { area: "Web", items: ["Next.js", "React", "TypeScript", "JavaScript", "Tailwind CSS", "Vite", "HTML e CSS"] },
   { area: "Mobile", items: ["Flutter", "Dart", "Firebase", "Google Maps API"] },
-  { area: "Backend", items: ["PHP e Laravel", "Java", "JSP e Servlets", "APIs REST", "Python"] },
-  { area: "Dados e ferramentas", items: ["MySQL", "PostgreSQL", "Git e GitHub", "Vercel", "Google Apps Script"] },
+  { area: "Backend", items: ["PHP, Laravel e Filament", "Java", "JSP e Servlets", "APIs REST", "Python"] },
+  { area: "Dados e ferramentas", items: ["MySQL", "PostgreSQL", "Git e GitHub", "Vercel", "Scrum e Trello", "Google Apps Script"] },
   {
     area: "Suporte informático",
     items: [
-      "Suporte técnico a utilizadores",
+      "Diagnóstico e reparação de computadores",
       "Instalação e configuração de sistemas e software",
-      "Manutenção de computadores",
+      "Manutenção de equipamentos e acessórios",
       "Redes (Cisco Packet Tracer)",
     ],
   },
