@@ -403,11 +403,6 @@ ul {
   font-size: 0.98rem;
 }
 
-.others__lead {
-  margin-top: 6px;
-  color: var(--muted);
-}
-
 .others__name {
   font-weight: 600;
 }

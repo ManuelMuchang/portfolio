@@ -131,7 +131,7 @@ export default function Portfolio() {
           </div>
 
           <div className="others">
-            <h3 className="others__title">Projetos académicos</h3>
+            <h3 className="others__title">Projetos pessoais</h3>
             <ul className="others__list">
               {otherProjects.map((p) => (
                 <li key={p.name}>
@@ -145,9 +145,6 @@ export default function Portfolio() {
 
           <div className="others">
             <h3 className="others__title">Propostas de conceito</h3>
-            <p className="others__lead">
-              Sites que criei por iniciativa própria para apresentar a empresas. Não são clientes.
-            </p>
             <ul className="others__list">
               {concepts.map((c) => (
                 <li key={c.name}>
